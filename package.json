@@ -1,13 +1,13 @@
 {
-  "name": "double-outline",
-  "displayName": "Double Outline",
-  "description": "Adds two double outline options (01 and 02) with color selection, inside/outside position, and preview.",
+  "name": "thick-outline",
+  "displayName": "Thick Outline",
+  "description": "Adds thick outline options with color and method (circle/square) selection, inside/outside position, and preview.",
   "version": "1.0",
-  "author": { "name": "Grok Assisted" },
+  "author": { "name": "Gabriel Bigardi" },
   "categories": [ "Scripts" ],
   "contributes": {
     "scripts": [
-      { "path": "./double_outline.lua" }
+      { "path": "./thick_outline.lua" }
     ]
   }
 }
