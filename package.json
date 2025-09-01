@@ -1,0 +1,13 @@
+{
+  "name": "double-outline",
+  "displayName": "Double Outline",
+  "description": "Adds two double outline options (01 and 02) with color selection, inside/outside position, and preview.",
+  "version": "1.0",
+  "author": { "name": "Grok Assisted" },
+  "categories": [ "Scripts" ],
+  "contributes": {
+    "scripts": [
+      { "path": "./double_outline.lua" }
+    ]
+  }
+}
